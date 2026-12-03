@@ -8,25 +8,8 @@ public class Main {
 
     public static void main(String[] args) {
 
-        longest_word();
-
-        numberOfOccurrences();
-
-        largest_number();
-
-        reverse();
-
-        menu();
-
-        randomNumbers();
-
-        passwordStrength();
-
-        fibonacci();
-    }
-
-    // 1.Write a program to find all of the longest word in a given dictionary.
-    public static void longest_word() {
+         // 1.Write a program to find all of the longest word in a given dictionary.
+    
         String[] dictionary = {"cat", "dog", "red", "is", "am"};
         int maxlength = 0;
         for (int i = 0; i < dictionary.length; i++) {
@@ -40,10 +23,9 @@ public class Main {
             }
         }
         System.out.println();
-    }
 
-    // 2. Write a program that displays the number of occurrences of an element in the array.
-    public static void numberOfOccurrences() {
+         // 2. Write a program that displays the number of occurrences of an element in the array.
+   
         int[] arrayNumber = {1, 1, 1, 3, 3, 5};
         String result = "";
 
@@ -64,22 +46,36 @@ public class Main {
         }
         System.out.print(result);
         System.out.println();
-    }
 
-    // 3.Write a program to find the k largest elements in a given array. Elements in the array can be in any order.
-    public static void largest_number() {
+         // 3.Write a program to find the k largest elements in a given array. Elements in the array can be in any order.
 
         int[] arrayLargest = {1, 4, 17, 7, 25, 3, 100};
-        int k = 3;
+        System.out.println("Enter (k) of number to find largest element in array");
+        int k = input.nextInt();
+        
         if (arrayLargest.length < k) {
             k = arrayLargest.length;
         }
         System.out.print(k + " largest elements of the said array are: ");
-        Arrays.sort(arrayLargest);
+        sort(arrayLargest); //call method from Q5.
         for (int i = arrayLargest.length - 1; i >= arrayLargest.length - k; i--) {
             System.out.print(arrayLargest[i] + " ");
         }
         System.out.println();
+    
+        numberOfOccurrences();
+
+        largest_number();
+
+        reverse();
+
+        menu();
+
+        randomNumbers();
+
+        passwordStrength();
+
+        fibonacci();
     }
 
     // 4. Create a method to reverse an array of integers. Implement the method without creating a new array.
