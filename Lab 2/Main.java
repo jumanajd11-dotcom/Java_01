@@ -62,10 +62,6 @@ public class Main {
             System.out.print(arrayLargest[i] + " ");
         }
         System.out.println();
-    
-        numberOfOccurrences();
-
-        largest_number();
 
         reverse();
 
